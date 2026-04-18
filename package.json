@@ -1,0 +1,14 @@
+{
+  "name": "soundwave",
+  "version": "1.0.0",
+  "description": "SoundCloud-style music upload and discovery platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "cors": "^2.8.5"
+  }
+}

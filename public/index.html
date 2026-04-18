@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoundWave - Music Upload & Discovery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🎵 SoundWave</div>
+    <nav class="nav-links">
+      <a href="#upload">Upload</a>
+      <a href="#discover">Discover</a>
+      <a href="#library">Library</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Upload, Stream & Discover Music</h1>
+      <p>Share your tracks, listen instantly, and explore artists across SoundCloud, Apple Music, and YouTube Music.</p>
+    </section>
+
+    <section id="upload" class="card">
+      <h2>Upload Your Song</h2>
+      <form id="uploadForm">
+        <input type="text" id="title" name="title" placeholder="Song title (optional)" />
+        <input type="text" id="artist" name="artist" placeholder="Artist name (optional)" />
+        <input type="file" id="musicFile" name="music" accept=".mp3,.wav,.ogg,.m4a,audio/*" required />
+        <button type="submit">Upload Song</button>
+      </form>
+      <p id="uploadStatus" class="status"></p>
+    </section>
+
+    <section id="discover" class="card">
+      <h2>Discover Artists & Songs</h2>
+      <div class="search-row">
+        <input type="text" id="discoverInput" placeholder="Search artist or song name..." />
+        <button id="discoverBtn">Search</button>
+      </div>
+      <div id="discoverResults" class="discover-results"></div>
+
+      <div class="embed-box">
+        <h3>Embed a SoundCloud Track</h3>
+        <p>Paste a SoundCloud track URL below to show the official player.</p>
+        <div class="search-row">
+          <input type="text" id="soundcloudUrl" placeholder="https://soundcloud.com/artist/track-name" />
+          <button id="embedBtn">Embed Track</button>
+        </div>
+        <div id="soundcloudEmbed"></div>
+      </div>
+    </section>
+
+    <section id="library" class="card">
+      <h2>Your Uploaded Songs</h2>
+      <div id="songsList" class="songs-list">
+        <p>Loading songs...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 SoundWave • Built for music creators & listeners</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
